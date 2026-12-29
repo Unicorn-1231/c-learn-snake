@@ -1,0 +1,23 @@
+# Visual Studio 的中间目录和输出目录
+.vs/
+x64/
+x86/
+Debug/
+Release/
+
+# 编译产物
+*.exe
+*.obj
+*.o
+*.out
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.lib
+
+# VS 用户级文件
+*.user
+*.suo
+*.sln.docstates
+ipch/
